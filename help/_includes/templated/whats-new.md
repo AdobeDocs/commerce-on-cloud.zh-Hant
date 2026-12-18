@@ -1,8 +1,8 @@
 ---
-source-git-commit: d3ad48adbb92d7d44bec859c12ad6152ad2c0862
+source-git-commit: 5e0cfdb73dbd53ff49c853256986fb62c4a68147
 workflow-type: tm+mt
-source-wordcount: '231'
-ht-degree: 3%
+source-wordcount: '119'
+ht-degree: 4%
 ---
 # 新功能範本
 
@@ -12,6 +12,4 @@ ht-degree: 3%
 
 | 說明 | 型別 | 日期/來源 |
 | --- | --- | --- |
-| 更新下列發行說明檔案： <br/>- [適用於Commerce的Cloud Docker &#x200B;](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/release-notes/cloud-docker#latest)：已新增v1.4.11發行說明，內容涵蓋nginx v1.30.7、PHP 8.1 FPM基礎影像更新至PHP 8.1.34，以及跨雲端工具的Java安全性強化。<br/>- [Cloud Tools Suite](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/release-notes/cloud-tools-suite)：已將Cloud Docker版本和來源標籤連結更新至v1.4.11。 | 發行說明 | [2026年11月20日](https://github.com/AdobeDocs/commerce-on-cloud.en/commit/d8b1e9b099c1c42094dc223248485b94d1c6a260) |
-| 已更新Commerce發行說明的[雲端修補程式](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches)，以包含[Adobe Commerce安全性更新APSB26-153](https://www.adobe.com/trust/security/products/commerce/apsb26-153.html)中參考的安全性改善。 | 發行說明 | [2026年10月13日](https://github.com/AdobeDocs/commerce-on-cloud.en/commit/287bd80401c6f3a3f0a0adc6d9d9019795207a56) |
-| 在ECE-Tools v2002.2.15發行後更新[CLI參考](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/dev-tools/ece-tools/ece-tools-cli-reference)和[錯誤訊息](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/dev-tools/ece-tools/error-reference)。 | 技術 | [2026年10月13日](https://github.com/AdobeDocs/commerce-on-cloud.en/commit/d27cc83271459bb3c8cb718fe72a1810d2f5a3c5) |
+| 更新下列發行說明檔案： <br/>- [適用於Commerce的Cloud Docker ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-docker#latest)：已新增v1.4.11發行說明，內容涵蓋nginx v1.30.7、PHP 8.1 FPM基礎影像更新至PHP 8.1.34，以及跨雲端工具的Java安全性強化。<br/>- [Cloud Tools Suite](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-tools-suite)：已將Cloud Docker版本和來源標籤連結更新至v1.4.11。 | 發行說明 | [2026年11月20日](https://github.com/AdobeDocs/commerce-on-cloud.en/commit/d8b1e9b099c1c42094dc223248485b94d1c6a260) |
