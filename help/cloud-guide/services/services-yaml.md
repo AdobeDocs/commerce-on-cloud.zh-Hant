@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 35ab85b64dabcaab652e3f0025b99bdcba81a080
+source-git-commit: 0cc9fc7a7e7c02d42104727aa3fb3dd4430f0888
 workflow-type: tm+mt
-source-wordcount: '1176'
+source-wordcount: '1229'
 ht-degree: 0%
 ---
 # 設定服務
@@ -63,7 +63,7 @@ ht-degree: 0%
 - [OpenSearch](opensearch.md)
 
 >[!NOTE]
->[在可用的版本](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure/service/rabbitmq#upgrading-the-rabbitmq-service)之間依序升級RabbitMQ。 例如，請勿直接從3.9升級至4.1。
+>[在可用的版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/rabbitmq#upgrading-the-rabbitmq-service)之間依序升級RabbitMQ。 例如，請勿直接從3.9升級至4.1。
 >
 >為了確保升級至新版本後，在RabbitMQ中重新建立自訂訊息佇列，請觸發完整部署。
 
@@ -209,7 +209,7 @@ mysql:
 
 ## 服務版本
 
-在雲端基礎結構上部署和測試的版本，會決定雲端基礎結構上Adobe Commerce的服務版本和相容性支援，這有時與Adobe Commerce內部部署支援的版本不同。 請參閱&#x200B;_安裝_&#x200B;指南中的[系統需求](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/installation-guide/system-requirements)，以取得Adobe已針對特定Adobe Commerce和Magento Open Source版本測試的協力廠商軟體相依性清單。
+在雲端基礎結構上部署和測試的版本，會決定雲端基礎結構上Adobe Commerce的服務版本和相容性支援，這有時與Adobe Commerce內部部署支援的版本不同。 請參閱&#x200B;_安裝_&#x200B;指南中的[系統需求](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements)，以取得Adobe已針對特定Adobe Commerce和Magento Open Source版本測試的協力廠商軟體相依性清單。
 
 ### 軟體EOL檢查
 
@@ -235,6 +235,10 @@ mysql:
 ### 升級已安裝的服務版本
 
 您可以更新`services.yaml`檔案中的服務組態來升級已安裝的服務版本。
+
+>[!IMPORTANT]
+>
+>在雲端基礎結構上的Adobe Commerce上，您無法直接將MariaDB從10.4版升級至11.4版。 首先從10.4升級至10.11，然後從10.11升級至11.4。 第一次升級使用`type: mysql:10.11`，第二次升級使用`type: mysql:11.4`。 等待每個部署完成，然後[驗證服務版本](#service-relationships)，再繼續下一次升級。
 
 1. 變更`.magento/services.yaml`檔案中服務的[`type`](#type)值：
 
